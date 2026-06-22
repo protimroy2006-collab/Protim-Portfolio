@@ -62,7 +62,7 @@ export default function About() {
                 I am a passionate Full-Stack Developer with a deep love for creating beautiful, scalable, and highly performant web applications. With a strong foundation in modern JavaScript frameworks and backend architectures, I bridge the gap between design and robust functionality.
               </p>
               <p className="text-zinc-600 dark:text-zinc-400 leading-relaxed mt-4">
-                Beyond coding, I'm constantly exploring new technologies, contributing to open-source, and finding ways to optimize digital experiences.
+                Beyond coding, I&apos;m constantly exploring new technologies, contributing to open-source, and finding ways to optimize digital experiences.
               </p>
             </div>
             

@@ -4,7 +4,7 @@ import { useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Briefcase, GraduationCap, Award, Calendar } from "lucide-react";
 
-const spring = { type: "spring" as const, stiffness: 100, damping: 20 };
+
 
 const experienceData = [
   {
@@ -80,7 +80,7 @@ export default function Experience() {
           ].map((tab) => (
             <button
               key={tab.id}
-              onClick={() => setActiveTab(tab.id as any)}
+              onClick={() => setActiveTab(tab.id as "experience" | "education" | "certifications")}
               className={`flex items-center gap-2 px-6 py-3 rounded-full text-sm font-medium transition-all ${
                 activeTab === tab.id
                   ? "bg-black dark:bg-white text-white dark:text-black"
